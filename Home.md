@@ -56,7 +56,7 @@ Use the opacity menu
 
 ![](https://github.com/hereafter/xeyes/blob/master/docs/images/opacity.gif)
 
-## 6. Lost Tracking the mouse
+## 6. Lost tracking the mouse
 
 When the mouse cursor is moving away from the monitor .Eyes is in, 
 The .eyes gadget will stop tracking.
