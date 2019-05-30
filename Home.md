@@ -4,7 +4,11 @@
 The .Eyes is the main app. You may get it for free from [Microsoft Store](https://www.microsoft.com/store/productId/9PHHHWQNBBFD)
 It contains the engine to run the gadget and four default themes.
 
+# How to Use
 
+When you launch .Eyes from start menu
+
+![](https://github.com/hereafter/xeyes/blob/master/docs/images/launcher.png)
 
 
 
