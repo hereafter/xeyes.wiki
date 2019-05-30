@@ -32,6 +32,8 @@ Click any of them will lead you to the download/purchase page from Microsoft Sto
 
 Here is a demo how to do it and what happens when installation is completed.
 
+Pictures are big, there maybe a slow-down in downloading the GIFs.
+
 ![](https://github.com/hereafter/xeyes/blob/master/docs/images/installaddon.gif)
 
 ![](https://github.com/hereafter/xeyes/blob/master/docs/images/pack.gif)
