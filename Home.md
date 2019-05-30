@@ -38,4 +38,16 @@ Pictures are big, there maybe a slow-down in downloading the GIFs.
 
 ![](https://github.com/hereafter/xeyes/blob/master/docs/images/pack.gif)
 
+## 3. Move the Gadget
+
+Simply drag and move the gadget
+
+![](https://github.com/hereafter/xeyes/blob/master/docs/images/move.gif)
+
+## 4. Change the Size
+
+Use the size menu
+
+![](https://github.com/hereafter/xeyes/blob/master/docs/images/size.gif)
+
 
