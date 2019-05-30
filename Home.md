@@ -22,4 +22,18 @@ Check the following demo to launch an instance.
 
 All these instances will keep running, until you close them. If you logout/shutdown before closing them, they will auto-start next time you login.
 
+## 2. Purchase and Install more Theme Packs
+
+In gadget picker, there is tab listing all packs currently on the Microsoft Store
+
+![](https://github.com/hereafter/xeyes/blob/master/docs/images/store.png)
+
+Click any of them will lead you to the download/purchase page from Microsoft Store.
+
+Here is a demo how to do it and what happens when installation is completed.
+
+![](https://github.com/hereafter/xeyes/blob/master/docs/images/installaddon.gif)
+
+![](https://github.com/hereafter/xeyes/blob/master/docs/images/pack.gif)
+
 
