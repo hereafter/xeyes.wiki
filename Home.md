@@ -20,4 +20,6 @@ Check the following demo to launch an instance.
 
 ![](https://github.com/hereafter/xeyes/blob/master/docs/images/launch.gif)
 
+All these instances will keep running, until you close them. If you logout/shutdown before closing them, they will auto-start next time you login.
+
 
