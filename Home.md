@@ -1,8 +1,10 @@
 .Eyes is a classic desktop gadget toy application. It rolls its eyes around following your mouse cursor. Inspired by the 
-[xeyes](https://www.x.org/releases/X11R7.6/doc/man/man1/xeyes.1.xhtml)
+[Xeyes](https://es.wikipedia.org/wiki/Xeyes)
+
+The .Eyes is the main app. You may get it for free from [Microsoft Store](https://www.microsoft.com/store/productId/9PHHHWQNBBFD)
+It contains the engine to run the gadget and four default themes.
 
 
-The .Eyes is the main app. It contains all the parts runs the gadget and with four default themes.
 
 
 
