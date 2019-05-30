@@ -13,4 +13,11 @@ When you launch .Eyes from start menu, should you see the following gadget picke
 All installed packages are shown in the first row.
 The second part of the window shows individual themes within selected gadget pack in the first row.
 
+## 1. Launch an instance of .Eyes
+
+You may launch many instances of .Eyes gadgets on the desktop.
+Check the following demo to launch an instance.
+
+![](https://github.com/hereafter/xeyes/blob/master/docs/images/launch.gif)
+
 
