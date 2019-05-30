@@ -6,11 +6,11 @@ It contains the engine to run the gadget and four default themes.
 
 # How to Use
 
-When you launch .Eyes from start menu
+When you launch .Eyes from start menu, should you see the following gadget picker.
 
 ![](https://github.com/hereafter/xeyes/blob/master/docs/images/launcher.png)
 
-
-
+All installed packages are shown in the first row.
+The second part of the window shows individual themes within selected gadget pack in the first row.
 
 
