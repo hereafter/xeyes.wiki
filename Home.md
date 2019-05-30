@@ -62,3 +62,16 @@ When the mouse cursor is moving away from the monitor .Eyes is in,
 The .eyes gadget will stop tracking.
 
 ![](https://github.com/hereafter/xeyes/blob/master/docs/images/other%20monitor.png)
+
+## 7. Uninstall theme packs
+
+
+Head to control panel > Apps & features
+filter by ".eyes"
+
+
+https://github.com/hereafter/xeyes/blob/master/docs/images/uninstall.png
+
+You may uninstall packs from there.
+
+
